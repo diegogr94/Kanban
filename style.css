@@ -1,0 +1,141 @@
+
+:root {
+    --colorFondoWeb: #3e083c;
+    --colorColumna: #ffffff;
+    --colorTarjeta: #ffffff;
+    --colorBorde: #cd91c7;       
+    --colorTexto: #000000;
+    --colorAcento: #feadff;      
+    --colorAcentoHover: #d980da; 
+    --colorRojo: #ff0000;        
+    
+    --fuentePrincipal: 'Trebuchet MS', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuentePrincipal);
+    background-color: var(--colorFondoWeb);
+    color: var(--colorTexto);
+}
+
+
+main {
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start; 
+    gap: 30px; 
+    padding: 40px;
+    flex-wrap: wrap; 
+}
+
+
+.columna {
+    background-color: var(--colorColumna);
+    width: 320px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    border-top: 5px solid var(--colorAcento); 
+    display: flex;
+    flex-direction: column;
+}
+
+.columna h2 {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 20px;
+   
+}
+
+
+.tarjeta {
+    background-color: var(--colorTarjeta);
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--colorBorde);
+    border-radius: 5px;
+    font-size: 0.9rem;
+    position: relative; 
+    cursor: grab;
+    word-wrap: break-word;     
+    white-space: pre-wrap;     
+    transition: padding-right 0.3s;
+}
+
+
+.tarjeta:hover {
+    padding-right: 35px; 
+    border-color: var(--colorAcentoHover);
+}
+
+.tarjeta:active {
+    cursor: grabbing;
+}
+
+
+.eliminar {
+    position: absolute;
+    right: 5px; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    
+    background: none;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    color: var(--colorRojo);
+    cursor: pointer;
+    
+    
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.tarjeta:hover .eliminar {
+    opacity: 1;
+}
+
+
+.agregar {
+    background-color: var(--colorAcento);
+    
+    border: none;
+    padding: 10px;
+    border-radius: 5px; 
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    width: 100%; 
+}
+
+.agregar:hover {
+    background-color: var(--colorAcentoHover);
+}
+
+.formulario-simple {
+    
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.formulario-simple textarea {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    resize: none; 
+}
+
+.formulario-simple button {
+    cursor: pointer;
+    padding: 5px 10px;
+    margin-right: 5px;
+}
